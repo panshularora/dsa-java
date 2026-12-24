@@ -10,7 +10,7 @@ public class question8 {
         
         //inputing
         for(int i=0; i<size; i++) {
-        5System.out.println("the values in the arrays for"+ i +"position is");
+        System.out.println("the values in the arrays for"+ i +"position is");
           numbers[i] = sc.nextInt();
       }
 

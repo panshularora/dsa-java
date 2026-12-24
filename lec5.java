@@ -10,7 +10,7 @@ public class lec5 {
         return sum;
     }
     public static int calculateProduct(int c, int d){
-        int product = a * b;
+        int product = c * d;
         return product;
     }
     public static void main(String args[]){

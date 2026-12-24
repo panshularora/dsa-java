@@ -1,4 +1,4 @@
-c1package leetcodeques;
+package leetcodeques;
 import java.util.*;
 // https://leetcode.com/problems/jump-game/
 

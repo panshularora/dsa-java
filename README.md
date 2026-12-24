@@ -9,12 +9,14 @@ Data structures and algorithms practice in Java: course exercises first, then Le
 | [`binarysearch/`](binarysearch) | Floor, ceiling, infinite array, mountain array |
 | [`sorting/`](sorting) | Bubble, selection, insertion and cyclic sort |
 | [`string/`](string) | String operators, palindrome |
-| [`leetcodeques/`](leetcodeques) | 42 LeetCode solutions under `array`, `binarysearch`, `sorting` and `string`. Each file is named by problem number, for example `question_704.java` |
+| [`leetcodeques/`](leetcodeques) | Solutions to 37 LeetCode problems under `array`, `binarysearch`, `sorting` and `string`. Each file is named by problem number, for example `question_704.java` |
 
 ## Run
 
 ```bash
-java leetcodeques/binarysearch/question_704.java   # Java 11+
+java leetcodeques/binarysearch/question_367.java   # Java 11+
 ```
+
+Most LeetCode files hold only the solution method, as LeetCode expects, so they have no `main` to run.
 
 I am redoing DSA in Python in [DSA-PYTHON](https://github.com/panshularora/DSA-PYTHON).
